@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light;
+
+  /* 冷灰石墨色阶：macOS 浅色，表面不带色相 */
+  --bg: #eceef1;
+  --chrome: #f6f7f9;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-sunken: #f3f4f6;
+  --sidebar: #f7f8fa;
+  --surface-hover: #e9ebef;
+  /* 次要按钮实底：比页脚条与卡片底色都深一档，浅底上仍能看出按钮边界 */
+  --control: #e9ebef;
+  --control-hover: #dde1e7;
+
+  /* 发丝线：主文字 8% / 14% 透明度 */
+  --border: rgba(19, 27, 46, 0.08);
+  --border-strong: rgba(19, 27, 46, 0.14);
+
+  /* 三种文字角色 */
+  --text: #1c1c1e;
+  --text-secondary: #6b7280;
+  --text-tertiary: #9299a5;
+
+  /* 强调色：系统蓝，白字对比度 4.5:1 以上 */
+  --accent: #0a6cff;
+  --accent-hover: #0058df;
+  --accent-ink: #0058df;
+  --accent-soft: #eaf2ff;
+
+  /* 语义色：低饱和，只承载语义 */
+  --danger: #d92d20;
+  --danger-soft: #fef0ef;
+  --danger-soft-hover: #fbe1de;
+  --success: #2f7d4f;
+  --warning: #c4320a;
+
+  /* 圆角：按元素尺寸分级，嵌套圆角 = 外层 - 内边距 */
+  --radius-xl: 12px;
+  --radius-lg: 10px;
+  --radius-md: 8px;
+  --radius-sm: 6px;
+
+  /* 中性阴影：浅、柔、小 */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 24px 56px rgba(0, 0, 0, 0.16);
+
+  /* 字体：英文用无衬线等宽字体，中文用思源黑体（Noto Sans SC 可变字体） */
+  --font-sans: "Cascadia Mono", Consolas, "Noto Sans SC Variable", "Source Han Sans SC",
+    "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", system-ui, monospace;
+  --font-mono: "Cascadia Mono", Consolas, ui-monospace, monospace;
+
+  /* 字号阶梯：整数像素，避免 100% DPI 取整不一致 */
+  --fs-2xs: 11px;
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-md: 14px;
+  --fs-lg: 16px;
+
+  /* 字重：Windows 中文字体只有 400 / 700 两档，全部映射到真实字重避免合成发虚 */
+  --fw-regular: 400;
+  --fw-medium: 700;
+  --fw-bold: 700;
+
+  /* 一条缓动曲线、两档时长 */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 0.14s;
+  --dur-slow: 0.22s;
+}
